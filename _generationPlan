@@ -1,0 +1,83 @@
+{
+  "componentsToGenerate": [
+    "Navigation",
+    "Hero",
+    "ServicesOverview",
+    "FeaturedCaseStudies",
+    "Testimonials",
+    "StatsSection",
+    "TeamPreview",
+    "CTASection",
+    "Footer",
+    "AboutHero",
+    "CompanyStory",
+    "TeamProfiles",
+    "Values",
+    "ServicesHero",
+    "ServiceCards",
+    "ProcessSection",
+    "TechStack",
+    "PortfolioHero",
+    "ProjectGrid",
+    "CaseStudyDetail",
+    "ContactForm"
+  ],
+  "estimatedChallenges": [
+    {
+      "component": "Navigation",
+      "challenge": "Multi-page routing and active state management",
+      "mitigation": "Use Next.js Link component with proper href paths, implement active state styling based on current route"
+    },
+    {
+      "component": "ProjectGrid",
+      "challenge": "Filtering functionality and state management",
+      "mitigation": "Use useState for filter state, implement filter logic with array methods, ensure proper key props"
+    },
+    {
+      "component": "TeamProfiles",
+      "challenge": "Dynamic rendering of multiple team members with images",
+      "mitigation": "Use map() with unique keys, placeholder images with proper alt text, responsive grid layout"
+    },
+    {
+      "component": "ContactForm",
+      "challenge": "Form validation and submission handling",
+      "mitigation": "Implement client-side validation, use controlled components, provide clear error messages"
+    },
+    {
+      "component": "ServicesOverview",
+      "challenge": "Linking to specific services on services page",
+      "mitigation": "Use anchor links or route to services page with scroll behavior"
+    },
+    {
+      "component": "FeaturedCaseStudies",
+      "challenge": "Consistent styling with portfolio page projects",
+      "mitigation": "Share same card component or styling between home and portfolio pages"
+    },
+    {
+      "component": "Hero",
+      "challenge": "Engaging animations without performance issues",
+      "mitigation": "Use CSS transforms and opacity for animations, implement intersection observer for scroll triggers"
+    },
+    {
+      "component": "StatsSection",
+      "challenge": "Animating numbers on scroll",
+      "mitigation": "Use intersection observer to trigger count-up animation when visible"
+    }
+  ],
+  "fixerContext": {
+    "expectedStructure": "Simple Next.js app. Components in components/ folder at root. app/page.tsx imports from ../components/",
+    "importPaths": "Use '../components/ComponentName' from app/page.tsx",
+    "commonIssues": [
+      "Missing 'use client' directive for interactive components (forms, filters, animations)",
+      "Import path mismatches - ensure '../components/' prefix from app/ folder",
+      "Image optimization - use Next.js Image component with proper width/height",
+      "Link components - use next/link for internal navigation between pages",
+      "Key props missing in mapped arrays for team members, services, projects",
+      "Responsive design - ensure mobile-first approach with proper breakpoints",
+      "Color consistency - use CSS variables or Tailwind config for brand colors",
+      "Form handling - ensure proper event handlers and state management",
+      "Navigation active states - implement logic to highlight current page",
+      "Cross-page consistency - ensure same header/footer on all pages"
+    ]
+  }
+}
